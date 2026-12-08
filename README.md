@@ -1,2 +1,19 @@
-# qubo-dense-vs-csr
-QUBO: dense vs CSR storage, simulated annealing and tabu search in C++
+# QUBO: dense vs CSR
+
+Сравнение плотного хранения и формата CSR для задач QUBO на C++.
+Имитация отжига и поиск с запретами используют одинаковый пересчёт
+изменения энергии по локальным полям.
+
+## Сборка
+g++ -O3 -march=native -std=c++17 qubo.cpp -o qubo
+
+## Запуск
+./qubo 500000 5 2500 > results.csv
+(шаги, число запусков, максимальный n)
+
+## Файлы
+- qubo.cpp: программа
+- results.csv: результаты, использованные в статье
+
+## Условия эксперимента
+Intel Core Ultra 5 125H, 24 ГБ ОЗУ, Windows 11, g++ 16.2.0 (MSYS2)
